@@ -1,0 +1,5 @@
+{
+  "name": "m2計算ツール",
+  "description": "現場ごとの面積（m2）計算と諸経費を管理・集計するアプリ。日計・月計の自動算出に対応しています。",
+  "requestFramePermissions": []
+}
